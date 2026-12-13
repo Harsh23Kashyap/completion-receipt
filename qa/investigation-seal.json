@@ -1,0 +1,10 @@
+{
+  "INVESTIGATION.md": "beda205d79e7b4231f972bb2becdd64b13a983484a9c228b707ad2d4a660e2a7",
+  "audit_investigation.py": "09e5e15e6fd5214e96fda80f5dc2664c4774c4308245394aed3914c5a9437cf0",
+  "INVESTIGATION_CHECKED.json": "100271ad428c059bd8d3afd844735c4fef771ce4de25a3557fdd53bd04b5122f",
+  "FREEZE.json": "e4329255b30102854dbfb5def710cc29974d13a9aa975a3bd386985d59ab5f43",
+  "qa/first-raw-seal.json": "0aef5608250abf640fd5327ae38b04b080c6af2da34f550298c12c4cdc71d998",
+  "qa/first-collection-seal.json": "549fe140df72e02056c3ddafa3e942fcd1d8e203fefeb65cfe04b95a0c927252",
+  "qa/fresh-collection-seal.json": "1864ea32d4927922c46b1600a86080d54a0384677ba43274710d76c16f14698a",
+  "qa/empty-final-diagnostic.log": "70595a908c859dae2e046612af4934f524f4a41041205555b61191674f8dfd68"
+}

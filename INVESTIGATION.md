@@ -1,0 +1,11 @@
+# Post-collection boundary investigation
+
+Both registered collections ended. Each native arm returned3,621correct Boolean answers and one exception: empty string, final=True, IndexError(tuple index out of range). Syntax-first and the specialized exact-domain control returned3,622correct answers each. All decisions, witnesses and exceptions replayed exactly after removing timing fields. The frozen registered checker reports complete:false and primary:null in both collections; those reports and the original protocol are preserved.
+
+The source-bound diagnostic points to LexerState.finalize in the pinned artifact: its initial continuation is an empty tuple, and the finalizer indexes c[-1]. This is an API-boundary observation, not a failure of the paper's semantic-constrained-decoding theorem or evidence that its complete LLM experiment fails. The experiment used the documented popl-artifact branch, not current-main execution. A separate source-only current-main inspection is retained privately and is not a full-main result.
+
+The already registered syntax prefilter rejects the empty completed string before reaching that path. It skipped2,644of3,622native calls per collection and made978. These are descriptive logical counts, not the withheld registered primary or a general speedup claim. Query timing sums were2.605/1.733seconds native/filtered in first and2.572/1.728seconds fresh. The specialized exact DFA took roughly4milliseconds and used no native calls, demonstrating how simple this particular regular language is. It cannot replace ChopChop on arbitrary grammars or semantic constraints. Timing setup is separate and machine/cache/order effects are not isolated.
+
+The independent regex/arithmetic oracle checks all concrete completions and enumerates every shorter suffix. It confirms471positive prefix receipts, with maximum shortest suffix length4, on the1811fixed inputs. These are finite authored-input checks; no LLM generation or TypeScript/egraph benchmark was run.
+
+No protocol/cohort/pruner/collection change or selective recollection was made after outcomes. audit_investigation.py is a separately labeled post-collection report. It verifies all frozen hashes, every oracle decision, the exact exception pattern, raw counts/timing arithmetic and first/fresh replay; it does not repair or overwrite the registered analysis.

@@ -1,0 +1,8 @@
+{
+  "arm": "native",
+  "cases": 1811,
+  "setup_seconds": 0.1424509999997099,
+  "complete": true,
+  "llm_calls": 0,
+  "network": "disabled"
+}

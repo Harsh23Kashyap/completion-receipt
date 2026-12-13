@@ -1,0 +1,8 @@
+{
+  "arm": "syntax",
+  "cases": 1811,
+  "setup_seconds": 0.0787332920008339,
+  "complete": true,
+  "llm_calls": 0,
+  "network": "disabled"
+}

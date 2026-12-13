@@ -1,0 +1,1 @@
+Authored protocol, thin native adapter/pruner, independent oracles, saved native results and browser tool. Full upstream source, paper, Docker/model artifacts, private identity/contact data and local browser QA excluded. Original execution paths in diagnostic logs retained to preserve sealed bytes. Registered primary remains withheld.

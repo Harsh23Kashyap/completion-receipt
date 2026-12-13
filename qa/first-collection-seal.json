@@ -1,0 +1,13 @@
+{
+  "results/first/CHECKED.json": "fcb28808f4a3fad7e59190c41f9494ab319fb84d02ca1914cfddebc59480b851",
+  "results/first/dfa-complete.json": "4afd886f6077e0c952a3aac68249f8980159197955d2ae642254e122e9485d90",
+  "results/first/dfa.jsonl": "d865a2b6490cec95104c31477d1e004dc4f87c7d02be76f5894408e98ae85eba",
+  "results/first/dfa.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "results/first/executions.json": "8385e77759d02562e457a4f0ddc7937e0637e55ab32ad502cd7f56bbf37a43b2",
+  "results/first/native-complete.json": "b7c342d4441962446694eb1fdb4662139eec24588adab1c339b0f15d8717cc98",
+  "results/first/native.jsonl": "d7d8e5825559a7d9370c55a5be0313e3353f5da793fd00202dcac037552fa231",
+  "results/first/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "results/first/syntax-complete.json": "24d678f595c4c5f1d553cd1721a8e79c9247bcf2404e371c618d59a32241cbcf",
+  "results/first/syntax.jsonl": "aafdb15b9b97f714cc7a8ffb6381a74cdaa472fb46bf17197502b206ba0e2e05",
+  "results/first/syntax.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

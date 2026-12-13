@@ -1,0 +1,33 @@
+{
+  "files": {
+    "PROTOCOL.md": "7c812b4eb320d4898382241168e0f458b1ddf11dedf388da900b8ff9f7dec7d0",
+    "cohort.json": "e7049081a93d43a96104eee5be9d12c1569ce248e7dd39a674b76dc2e000a23f",
+    "make_cohort.py": "59c6f073b2970ddee583d66820840eaf91642a3eb2bd6f6e9adb0d08092b92b8",
+    "domain.py": "29f489ba595a03bd39197613154351d46f6d9aaa269438a4fdc5393d4b38fad2",
+    "native.py": "34d4290c0cd20209cd556fb060119c9235354229d2e2ca5197bce775e39b97a1",
+    "collect.py": "b9a3f479cfb1e90735fde97f755fc4123f3e0cd6f9e70e7c533f2ca47ab48ce6",
+    "check_results.py": "a6f6be38160793c015a6781edd3fa84b4b1ab2dad00c369877788f4edb0de3bb",
+    "test_oracle.py": "25598559ed71bc778ae10541b2338faf5486731876d82520dfe6aa4b037fe3bb",
+    "run_study.py": "32827fe584495ba2c88738c7b6261a8ad69dda0f184f8311d438b17d236f3996",
+    "qa/python-environment.txt": "841b2e0ae795666fd03279a532bf3143aaae84d7a190d9794cc58360fea73fe2"
+  },
+  "author_files": {
+    "core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "core/grammar.py": "6f5a77e44fb4c918ee1034b94aef616290758f2711f3bf3e23d15d91c3fcfe0c",
+    "core/lark/attribute_grammar.lark": "ea598c284ee48da6f030d78aea11a44571fb6b2d0c609cadcc8b170169558e52",
+    "core/lark/from_lark.py": "12f74f9e37e297fda90c89e755ef3baff8cdf110ffaf24fdad71c43fa73b8194",
+    "core/lexing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "core/lexing/lexing.py": "1bb91242e0c1c3f37d8b12205482532ab5746c47aa28f6c3de594354e591a6a7",
+    "core/lexing/token.py": "4cd051a61d869496cf26349dffddfec09ac4d2145f71c74872dfd0f4bcdf97cb",
+    "core/parser.py": "408f6cdf0a1a018ee91e63de878c09201d413afcd9b4ea28640277d4e65cf7ce",
+    "core/rewrite.py": "83ca682bc3de4c73b74e5a6e5f8778e1bc0fe24d263876eaef32b9aed07315db",
+    "core/utils.py": "33408aa083f4d6819a1f59aab5009f04bbe2a5f99b10e185ab254c198f0eacf0",
+    "demo/abstract_syntax.py": "2ad0382ac4e409db79960ea97d3ba86b44ef9a33d93d982422362439f844c4ec",
+    "demo/grammar.lark": "7cfaf8fceced04dd4451450bf6f35822abdb02f9ba87ac4b6553150936f660ac",
+    "demo/pruner.py": "dd412e4668ad3ade6cb0aaacaee32aa0017cac5c633042a1fc8b2e17ad2914d6",
+    "llm/realizability.py": "8981d4f7b62d3c356f8795a819f973c01f8e296bb4d26df32d1ead0814aa9a9b"
+  },
+  "upstream_head": "7a88a5b67f4f1940cec18e7f9fb654bdbb73ee23",
+  "before_native_study_outcomes": true,
+  "scope": "Native prefix/pruner calls, no language-model generation; first/fresh orders prospectively fixed."
+}

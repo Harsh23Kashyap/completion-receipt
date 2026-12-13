@@ -1,0 +1,95 @@
+{
+  "scope": "Post-collection failure investigation, not a changed registered analysis or completed primary. Specialized finite sum-language domain; no LLM generation.",
+  "collections": {
+    "first": {
+      "arms": {
+        "native": {
+          "correct_answers": 3621,
+          "exceptions": [
+            {
+              "id": 0,
+              "prefix": "",
+              "final": true,
+              "error": "IndexError('tuple index out of range')"
+            }
+          ],
+          "queries": 3622,
+          "native_calls": 3622,
+          "wall_seconds_descriptive": 2.604853807031759,
+          "positive_prefix_receipts": 471,
+          "max_shortest_suffix_length": 4
+        },
+        "syntax": {
+          "correct_answers": 3622,
+          "exceptions": [],
+          "queries": 3622,
+          "native_calls": 978,
+          "wall_seconds_descriptive": 1.7326325469985022,
+          "positive_prefix_receipts": 471,
+          "max_shortest_suffix_length": 4
+        },
+        "dfa": {
+          "correct_answers": 3622,
+          "exceptions": [],
+          "queries": 3622,
+          "native_calls": 0,
+          "wall_seconds_descriptive": 0.003946380995330401,
+          "positive_prefix_receipts": 471,
+          "max_shortest_suffix_length": 4
+        }
+      },
+      "calls_skipped_descriptive": 2644,
+      "syntax_native_wall_ratio_descriptive": 0.6651553888825891,
+      "registered_primary": null
+    },
+    "fresh": {
+      "arms": {
+        "native": {
+          "correct_answers": 3621,
+          "exceptions": [
+            {
+              "id": 0,
+              "prefix": "",
+              "final": true,
+              "error": "IndexError('tuple index out of range')"
+            }
+          ],
+          "queries": 3622,
+          "native_calls": 3622,
+          "wall_seconds_descriptive": 2.571534007012815,
+          "positive_prefix_receipts": 471,
+          "max_shortest_suffix_length": 4
+        },
+        "syntax": {
+          "correct_answers": 3622,
+          "exceptions": [],
+          "queries": 3622,
+          "native_calls": 978,
+          "wall_seconds_descriptive": 1.7281250239466317,
+          "positive_prefix_receipts": 471,
+          "max_shortest_suffix_length": 4
+        },
+        "dfa": {
+          "correct_answers": 3622,
+          "exceptions": [],
+          "queries": 3622,
+          "native_calls": 0,
+          "wall_seconds_descriptive": 0.004046267942612758,
+          "positive_prefix_receipts": 471,
+          "max_shortest_suffix_length": 4
+        }
+      },
+      "calls_skipped_descriptive": 2644,
+      "syntax_native_wall_ratio_descriptive": 0.6720210657272555,
+      "registered_primary": null
+    }
+  },
+  "decision_witness_exception_replay": {
+    "native": true,
+    "syntax": true,
+    "dfa": true
+  },
+  "frozen_records_unchanged": true,
+  "registered_primary": null,
+  "finding": "Pinned native API raises on empty final input; syntax-first and exact-domain control return false. Other recorded decisions agree with independent oracle."
+}

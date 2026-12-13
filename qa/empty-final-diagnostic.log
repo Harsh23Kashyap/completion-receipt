@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<stdin>", line 5, in <module>
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/nadia-polikarpova/author-code/llm/realizability.py", line 24, in realizable
+    lexes = lex(prefix, self.lexerspec, final)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/nadia-polikarpova/author-code/core/lexing/lexing.py", line 103, in lex
+    lstate = lstate.finalize()
+             ^^^^^^^^^^^^^^^^^
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/nadia-polikarpova/author-code/core/lexing/lexing.py", line 47, in finalize
+    if c[-1].nullable()
+       ~^^^^
+IndexError: tuple index out of range
+Separate post-collection API-boundary diagnostic; original records unchanged.

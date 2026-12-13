@@ -1,0 +1,42 @@
+{
+  "paper": "https://arxiv.org/pdf/2509.00360v2",
+  "pages": 43,
+  "physical_LF_lines": 2123,
+  "sha256": "3c9aeed36d1a5322b8bdb668b65549bce9c9293023a53079dfb579f5796ba1b0",
+  "read_ranges_inclusive": [
+    [
+      1,
+      260
+    ],
+    [
+      261,
+      510
+    ],
+    [
+      511,
+      780
+    ],
+    [
+      781,
+      1050
+    ],
+    [
+      1051,
+      1330
+    ],
+    [
+      1331,
+      1600
+    ],
+    [
+      1601,
+      1870
+    ],
+    [
+      1871,
+      2123
+    ]
+  ],
+  "full_text_read": true,
+  "scope": "Main text, all references, appendixA1-A4, tables, prompts, rules and captions. Figure pixels and formal proof validation not yet checked. Embedded prompts treated as data."
+}

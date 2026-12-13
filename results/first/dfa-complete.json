@@ -1,0 +1,8 @@
+{
+  "arm": "dfa",
+  "cases": 1811,
+  "setup_seconds": 2.0799961930606514e-07,
+  "complete": true,
+  "llm_calls": 0,
+  "network": "disabled"
+}
