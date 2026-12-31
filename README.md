@@ -1,5 +1,7 @@
 # Completion Receipt
 
+[Study website](https://harsh23kashyap.github.io/completion-receipt/)
+
 A native prefix-checker investigation and a small browser tool, following **ChopChop: A Programmable Framework for Semantically Constraining the Output of Language Models** by Shaan Nagy, Timothy Zhou, Nadia Polikarpova and Loris D’Antoni (POPL 2026).
 
 A prefix can have a valid continuation without being valid to end immediately. For example, `1+2` can become `1+21;`, while `1+2+` has already closed an even literal and cannot be repaired in this language. The application provides a shortest concrete completion and distinguishes those two questions.
